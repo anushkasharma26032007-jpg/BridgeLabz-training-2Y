@@ -1,0 +1,15 @@
+package Codeforces;
+import java.util.Scanner;
+public class Flagremove {
+    static void main() {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        String s = sc.next();
+        for(int i=0;i<s.length();i++){
+            if(s.charAt(i)==s.charAt(i+1));
+            s = s.substring(0, i) + s.substring(i + 1);
+            i++;
+        }
+        System.out.println(s);
+    }
+}
