@@ -1,0 +1,26 @@
+import java.util.Scanner;
+public class  AddTwoNumber{
+public static void main(Strings [] args){
+ListNode ans = new ListNode(0);
+int carry =0;
+ListNode current = ans;
+while(l1!=null || l2!=null ||carry!=0){
+int x=0;
+if(l1 != null){
+x  = l1.val;
+l1 = l1.next;
+}
+int y =0;
+if(l2!= null){
+y = l2.val;
+l2 =l2.next;
+}
+int sum = x+y+carry;
+carry = sum/10;
+int digit = sum %10;
+current.next = new ListNode(digit);
+current = current.next;
+}
+return ans.next;
+}
+}
