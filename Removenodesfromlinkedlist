@@ -1,0 +1,11 @@
+public class RemovenodesfromaLinkedList{
+public static void main(String [] args){
+ListNode current = head;
+while(current  !=null && current.next != null){
+if(current.val > current.next.val){
+current.next = currrent.next.next;
+}
+}
+return head;
+}
+}
